@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34723.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "intersected in matrix #18", "intersected in matrix #18\intersected in matrix #18.vcxproj", "{AE1AFB16-06B0-4270-B286-A7634E9F2A38}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE1AFB16-06B0-4270-B286-A7634E9F2A38}.Debug|x64.ActiveCfg = Debug|x64
+		{AE1AFB16-06B0-4270-B286-A7634E9F2A38}.Debug|x64.Build.0 = Debug|x64
+		{AE1AFB16-06B0-4270-B286-A7634E9F2A38}.Debug|x86.ActiveCfg = Debug|Win32
+		{AE1AFB16-06B0-4270-B286-A7634E9F2A38}.Debug|x86.Build.0 = Debug|Win32
+		{AE1AFB16-06B0-4270-B286-A7634E9F2A38}.Release|x64.ActiveCfg = Release|x64
+		{AE1AFB16-06B0-4270-B286-A7634E9F2A38}.Release|x64.Build.0 = Release|x64
+		{AE1AFB16-06B0-4270-B286-A7634E9F2A38}.Release|x86.ActiveCfg = Release|Win32
+		{AE1AFB16-06B0-4270-B286-A7634E9F2A38}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {48C4E1E4-B434-4CCB-ACFE-E9B13E7B4572}
+	EndGlobalSection
+EndGlobal

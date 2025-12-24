@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34928.147
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "overlap Periods #58", "overlap Periods #58\overlap Periods #58.vcxproj", "{BF799CF4-1804-4F09-B903-72BA3113F208}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF799CF4-1804-4F09-B903-72BA3113F208}.Debug|x64.ActiveCfg = Debug|x64
+		{BF799CF4-1804-4F09-B903-72BA3113F208}.Debug|x64.Build.0 = Debug|x64
+		{BF799CF4-1804-4F09-B903-72BA3113F208}.Debug|x86.ActiveCfg = Debug|Win32
+		{BF799CF4-1804-4F09-B903-72BA3113F208}.Debug|x86.Build.0 = Debug|Win32
+		{BF799CF4-1804-4F09-B903-72BA3113F208}.Release|x64.ActiveCfg = Release|x64
+		{BF799CF4-1804-4F09-B903-72BA3113F208}.Release|x64.Build.0 = Release|x64
+		{BF799CF4-1804-4F09-B903-72BA3113F208}.Release|x86.ActiveCfg = Release|Win32
+		{BF799CF4-1804-4F09-B903-72BA3113F208}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {413701F0-C2EE-4AB0-BCC1-F5EC6E268A4C}
+	EndGlobalSection
+EndGlobal
